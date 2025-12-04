@@ -112,7 +112,7 @@ sync-kes-version:
 
 sync-minio-server-docs:
 	@echo "Retrieving select docs from github.com/minio/minio/docs"
-	@(./sync-minio-server-docs.sh)
+	#@(./sync-minio-server-docs.sh)
 
 sync-minio-version:
 	@echo "Retrieving MinIO latest version and download URLs"
